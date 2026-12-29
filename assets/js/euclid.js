@@ -20,9 +20,9 @@ function getDivider(a, b) {
 
 
 try {
-  console.log(getDividerLoop(45, 15));
-  console.log(getDividerLoop(24, 15));
-  console.log(getDividerLoop(24, 23));
+  console.log(getDivider(45, 15));
+  console.log(getDivider(24, 15));
+  console.log(getDivider(24, 23));
 } catch (err) {
   console.error(`${err.name}: ${err.message}`);
 }
